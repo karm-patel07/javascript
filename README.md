@@ -1,1 +1,1 @@
-this is a java script code
+this is a javascript code
